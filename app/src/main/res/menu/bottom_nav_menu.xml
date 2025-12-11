@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_manage"
+        android:icon="@drawable/ic_calendar"
+        android:title="Manage" />
+
+    <item
+        android:id="@+id/nav_add"
+        android:icon="@drawable/ic_add"
+        android:title="Add New" />
+
+    <item
+        android:id="@+id/nav_stats"
+        android:icon="@drawable/ic_calendar"
+        android:title="Stats" />
+    <item
+        android:id="@+id/nav_user"
+        android:icon="@drawable/outline_contacts_product_24"
+        android:title="Collaborator" />
+</menu>

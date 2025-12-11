@@ -1,0 +1,44 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="8dp">
+
+    <EditText
+        android:id="@+id/editTicketType"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:hint="Type (VIP...)"
+        android:textSize="14sp"/>
+
+    <EditText
+        android:id="@+id/editTicketQuantity"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.8"
+        android:layout_marginStart="4dp"
+        android:inputType="number"
+        android:hint="Qty"
+        android:textSize="14sp"/>
+
+    <EditText
+        android:id="@+id/editTicketPrice"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:layout_marginStart="4dp"
+        android:inputType="numberDecimal"
+        android:hint="Price (VND)"
+        android:textSize="14sp"/>
+
+    <ImageButton
+        android:id="@+id/btnDeleteTicket"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="8dp"
+        android:src="@drawable/delete_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+        android:tint="#FF5252" />
+</LinearLayout>
